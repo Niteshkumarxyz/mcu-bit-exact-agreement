@@ -1,0 +1,20 @@
+routine,class,accumulators,next_to_ties,differences
+gemmlowp,D,2000000,1000000,0
+"CMSIS-NN, default",D,2000000,1000000,0
+"CMSIS-NN, single rounding option",S,2000000,1000000,0
+"ESP-NN, default",D,2000000,1000000,0
+"ESP-NN, fast option in C",D,2000000,1000000,0
+"muRISCV-NN, default",D,2000000,1000000,0
+"muRISCV-NN, single rounding option",S,2000000,1000000,0
+"TensorFlow Lite Micro, default",S,2000000,1000000,0
+"TOSA, SINGLE_ROUND",S,2000000,1000000,0
+"TOSA, DOUBLE_ROUND",D,2000000,1000000,0
+"NNoM, default",half up,2000000,1000000,0
+"NNoM, NNOM_TRUNCATE",floor,2000000,1000000,0
+ESP-DL on ESP32 and ESP32-S3,half up,2000000,1000000,0
+ESP-DL on ESP32-P4,half even,2000000,1000000,0
+PULP-NN,"floor, 0 to 255",2000000,1000000,0
+"XNNPACK, fp32 kernels","float even, -128 to 127",2000000,1000000,0
+"XNNPACK, rndnu kernels","float scale, half up, -128 to 127",2000000,1000000,0
+"TinyEngine, fpreq kernels","float, toward zero",2000000,1000000,0
+TinyMaix,"float, toward zero, -128 to 127",2000000,1000000,0

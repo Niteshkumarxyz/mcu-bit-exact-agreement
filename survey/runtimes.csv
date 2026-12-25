@@ -1,0 +1,24 @@
+runtime,repository,commit,date,file,line,rounding,checked
+"TensorFlow Lite Micro, since 16 Dec 2026",https://github.com/tensorflow/tflite-micro,0afb6241,2026-12-17,tensorflow/lite/micro/kernels/internal/common.cc,31,S (D with TFLITE_SINGLE_ROUNDING=0),kernels
+CMSIS-NN 8.1.0,https://github.com/ARM-software/CMSIS-NN,1b0d6776,2026-12-15,Include/arm_nnsupportfunctions.h,1745,D (S with CMSIS_NN_USE_SINGLE_ROUNDING),kernels
+ESP-NN 1.6.0,https://github.com/espressif/esp-nn,9f16d67f,2026-12-01,src/common/common_functions.h,140,D,kernels
+gemmlowp,https://github.com/google/gemmlowp.git,16e8662c,2023-11-04,fixedpoint/fixedpoint.h,368,D,compiled
+muRISCV-NN,https://github.com/tum-ei-eda/muriscv-nn.git,b40bff11,2026-12-21,Include/muriscv_nn_support_functions.h,2297,"D (S with an option, scalar code only)",compiled
+TOSA 1.1 pseudocode,https://github.com/arm/tosa-specification.git,139d9164,2026-11-30,tosa.xml,4712,"S or D, chosen per operator",compiled
+"ExecuTorch, Cortex-M",https://github.com/pytorch/executorch.git,06870ff7,2026-12-24,backends/cortex_m/utils.py,111,D,read
+Cadence HiFi 4 library,https://github.com/foss-xtensa/nnlib-hifi4,fade051c,2026-09-04,xa_nnlib/algo/common/include/xa_nnlib_quant_macros.h,25,"S or D, by a macro",read
+LiteRT,https://github.com/google-ai-edge/LiteRT.git,5ae4deeb,2026-12-24,tflite/kernels/internal/BUILD,501,"D, S or U, by operator and kernel set",kernels
+"XNNPACK, fp32 kernels",https://github.com/google/XNNPACK.git,96b16dce,2026-12-23,src/xnnpack/requantization.h,30,"single-precision scale, ties to even",kernels
+"XNNPACK, rndnu kernels",https://github.com/google/XNNPACK.git,96b16dce,2026-12-23,src/xnnpack/requantization.h,140,"one rounding, ties up",compiled
+ONNX Runtime,https://github.com/microsoft/onnxruntime.git,60d22618,2026-12-25,onnxruntime/core/mlas/lib/quantize.cpp,1255,"single-precision scale, ties to even",read
+TVM 0.18,https://github.com/apache/tvm,22a9d388,2024-10-12,src/relay/qnn/op/requantize.cc,156,"one rounding, ties up or away from zero, by an option",read
+QNNPACK in PyTorch,https://github.com/pytorch/pytorch.git,eb65273c,2026-12-25,aten/src/ATen/native/quantized/cpu/qnnpack/src/requantization/fp32-scalar.c,16,"single-precision scale, ties to even",read
+"ESP-DL 3.3, ESP32 and ESP32-S3",https://github.com/espressif/esp-dl.git,ffd9cbc4,2026-12-25,operator_support_state.md,14,"power-of-two scale, ties up",compiled
+"ESP-DL 3.3, ESP32-P4",https://github.com/espressif/esp-dl.git,ffd9cbc4,2026-12-25,operator_support_state.md,16,"power-of-two scale, ties to even",compiled
+NNoM,https://github.com/majianjia/nnom.git,4d1d8fc0,2024-04-08,inc/nnom.h,47,"power-of-two scale, ties up (or truncation)",compiled
+PULP-NN,https://github.com/pulp-platform/pulp-nn.git,288d06b7,2023-10-18,32bit/include/pulp_nn_utils.h,25,truncation,compiled
+CMix-NN,https://github.com/EEESlab/CMix-NN.git,a97415fd,2020-03-19,src/ConvolutionFunctions/arm_depthwise_separable_conv_HWC_u8_u2_u4.c,254,truncation,read
+TinyEngine,https://github.com/mit-han-lab/tinyengine.git,47bb283c,2024-11-27,experimental/vww/lib/TinyEngine/src/convolve_s8_kernel3_inputch3_stride2_pad1_fpreq.c,374,"single-precision scale, toward zero",compiled
+TinyMaix,https://github.com/sipeed/TinyMaix.git,0532eceb,2025-02-05,src/tm_layers.c,57,"single-precision scale, toward zero",compiled
+MicroFlow,https://github.com/matteocarnelos/microflow-rs.git,89ad16dd,2026-11-10,src/ops/fully_connected.rs,68,"single precision, ties away from zero",read
+embARC MLI,https://github.com/foss-for-synopsys-dwc-arc-processors/embarc_mli,b364bc13,2022-11-08,README.md,167,"ties up or to even, by an option",read
