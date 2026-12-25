@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Bit-exact agreement of int8 inference on heterogeneous microcontrollers: code, logs and results"
+type: dataset
+version: 1.0.0
+date-released: 2026-12-25
+repository-code: "https://github.com/Niteshkumarxyz/mcu-bit-exact-agreement"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+authors:
+  - given-names: Nitesh
+    family-names: Kumar
+    orcid: "https://orcid.org/0009-0009-7911-8936"
+    affiliation: "Amity Institute of Information Technology, Amity University Patna"
+  - given-names: Rituraj
+    family-names: Singh
+    affiliation: "Amity Institute of Information Technology, Amity University Patna"
+  - given-names: Aman
+    family-names: Kumar
+    affiliation: "Amity Institute of Information Technology, Amity University Patna"
+  - name: Priyadarshni
